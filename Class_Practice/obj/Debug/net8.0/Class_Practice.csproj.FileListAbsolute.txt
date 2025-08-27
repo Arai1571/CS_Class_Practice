@@ -1,0 +1,14 @@
+/Users/ueno/Documents/CS/Class_Practice/Class_Practice/bin/Debug/net8.0/Class_Practice
+/Users/ueno/Documents/CS/Class_Practice/Class_Practice/bin/Debug/net8.0/Class_Practice.deps.json
+/Users/ueno/Documents/CS/Class_Practice/Class_Practice/bin/Debug/net8.0/Class_Practice.runtimeconfig.json
+/Users/ueno/Documents/CS/Class_Practice/Class_Practice/bin/Debug/net8.0/Class_Practice.dll
+/Users/ueno/Documents/CS/Class_Practice/Class_Practice/bin/Debug/net8.0/Class_Practice.pdb
+/Users/ueno/Documents/CS/Class_Practice/Class_Practice/obj/Debug/net8.0/Class_Practice.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ueno/Documents/CS/Class_Practice/Class_Practice/obj/Debug/net8.0/Class_Practice.AssemblyInfoInputs.cache
+/Users/ueno/Documents/CS/Class_Practice/Class_Practice/obj/Debug/net8.0/Class_Practice.AssemblyInfo.cs
+/Users/ueno/Documents/CS/Class_Practice/Class_Practice/obj/Debug/net8.0/Class_Practice.csproj.CoreCompileInputs.cache
+/Users/ueno/Documents/CS/Class_Practice/Class_Practice/obj/Debug/net8.0/Class_Practice.dll
+/Users/ueno/Documents/CS/Class_Practice/Class_Practice/obj/Debug/net8.0/refint/Class_Practice.dll
+/Users/ueno/Documents/CS/Class_Practice/Class_Practice/obj/Debug/net8.0/Class_Practice.pdb
+/Users/ueno/Documents/CS/Class_Practice/Class_Practice/obj/Debug/net8.0/Class_Practice.genruntimeconfig.cache
+/Users/ueno/Documents/CS/Class_Practice/Class_Practice/obj/Debug/net8.0/ref/Class_Practice.dll
